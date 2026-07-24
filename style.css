@@ -1,7 +1,10 @@
 @import url('https://fonts.googleapis.com/css?family=Muli&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&family=Gravitas+One&display=swap');
 
 * {
   box-sizing: border-box;
+  padding: 0;
+  margin: 0;
 }
 
 body {
@@ -13,6 +16,9 @@ h1 {
   margin: 50px 0 30px;
   padding: 60px;
   text-align: center;
+  font-family: 'Cormorant';
+  font-size: 3rem;
+  font-weight: 900;
 }
 
 .faq-container {
