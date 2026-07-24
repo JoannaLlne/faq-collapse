@@ -6,7 +6,7 @@
 
 body {
   font-family: 'Muli', sans-serif;
-  background-color: #dfdddd;
+  background-color: #e1e0e0;
 }
 
 h1 {
@@ -33,7 +33,7 @@ h1 {
 
 .faq.active {
   background-color: #fff;
-  box-shadow: 6px 5px 14px 2px rgba(0,0,0,0.86)
+  box-shadow: 2px 3px 10px 2px rgba(0,0,0,0.86)
 }
 
 
