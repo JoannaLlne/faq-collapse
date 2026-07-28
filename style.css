@@ -77,11 +77,11 @@ h1 {
   outline: 0;
 }
 
-.faq-toggle .fa-times {
+.faq-toggle .fa-chevron-up {
   display: none;
 }
 
-.faq.active .faq-toggle .fa-times {
+.faq.active .faq-toggle .fa-chevron-up {
   color: black;
   display: block;
 }
@@ -90,6 +90,3 @@ h1 {
   display: none;
 }
 
-.faq.active .faq-toggle {
-  border: 1px solid #000;
-}
