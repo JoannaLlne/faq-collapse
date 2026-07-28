@@ -82,7 +82,7 @@ h1 {
 }
 
 .faq.active .faq-toggle .fa-times {
-  color: #black;
+  color: black;
   display: block;
 }
 
